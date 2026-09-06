@@ -6,10 +6,9 @@
     "email": "oyekamalkhan@gmail.com",
     "phone": "+92 336 0506129",
     "location": "Islamabad, Pakistan",
-    "bio": "Senior Backend Engineer with 4+ years of experience building and scaling production systems. Python/Django specialist with deep AWS expertise (Terraform, ECS, RDS, S3). Skilled in system design, performance optimization, zero-downtime migrations, and CI/CD. Proven ability to own backend services end-to-end while leveraging AI tools (Claude) to accelerate development velocity and architectural decisions. Builder of AI-powered side projects. Strong track record mentoring junior engineers.",
+    "bio": "Senior Backend Engineer with 5+ years of experience building and scaling production systems. Python/Django specialist with deep AWS expertise (Terraform, ECS, RDS, S3). Skilled in system design, performance optimization, zero-downtime migrations, and CI/CD. Proven ability to own backend services end-to-end while leveraging AI tools (Claude) to accelerate development velocity and architectural decisions. Builder of AI-powered side projects. Strong track record mentoring junior engineers.",
     "image": "https://ui-avatars.com/api/?name=Muhammad+Kamal&size=200&background=0f3e17&color=fffefc"
   },
-
   "social": [
     {
       "platform": "GitHub",
@@ -37,7 +36,6 @@
       "icon": "twitter"
     }
   ],
-
   "experience": [
     {
       "company": "Taleemabad",
@@ -115,24 +113,86 @@
       ]
     }
   ],
-
   "skills": {
-    "Backend": ["Python", "Django", "Django REST Framework", "FastAPI", "Flask"],
-    "Databases": ["PostgreSQL", "Redis", "Elasticsearch", "Multi-tenant Architectures"],
-    "AWS & Infrastructure": ["ECS Fargate", "RDS (Multi-AZ, Replication)", "S3 & Presigned URLs", "CloudFront", "Lambda", "Terraform", "CloudWatch", "IAM"],
-    "Async & Messaging": ["Celery", "Kafka", "RabbitMQ", "Background Job Architecture"],
-    "Frontend": ["React", "TypeScript", "Vite", "TailwindCSS", "Axios"],
-    "CI/CD & DevOps": ["Docker", "Docker Compose", "GitHub Actions", "ECR", "GitOps"],
-    "Observability": ["Prometheus", "Grafana", "CloudWatch", "ELK Stack", "Custom Dashboards"],
-    "AI & Modern Development": ["Claude (AI-Augmented Development)", "Langfuse Tracing", "AI-Powered Workflows", "LLM Integration", "Agent Design"],
-    "Engineering Practices": ["System Design", "Performance Optimization", "Zero-Downtime Migrations", "Production Ownership", "Mentoring", "Performance Testing", "Incident Response"]
+    "Backend": [
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "FastAPI",
+      "Flask"
+    ],
+    "Databases": [
+      "PostgreSQL",
+      "Redis",
+      "Elasticsearch",
+      "Multi-tenant Architectures"
+    ],
+    "AWS & Infrastructure": [
+      "ECS Fargate",
+      "RDS (Multi-AZ, Replication)",
+      "S3 & Presigned URLs",
+      "CloudFront",
+      "Lambda",
+      "Terraform",
+      "CloudWatch",
+      "IAM"
+    ],
+    "Async & Messaging": [
+      "Celery",
+      "Kafka",
+      "RabbitMQ",
+      "Background Job Architecture"
+    ],
+    "Frontend": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "TailwindCSS",
+      "Axios"
+    ],
+    "CI/CD & DevOps": [
+      "Docker",
+      "Docker Compose",
+      "GitHub Actions",
+      "ECR",
+      "GitOps"
+    ],
+    "Observability": [
+      "Prometheus",
+      "Grafana",
+      "CloudWatch",
+      "ELK Stack",
+      "Custom Dashboards"
+    ],
+    "AI & Modern Development": [
+      "Claude (AI-Augmented Development)",
+      "Langfuse Tracing",
+      "AI-Powered Workflows",
+      "LLM Integration",
+      "Agent Design"
+    ],
+    "Engineering Practices": [
+      "System Design",
+      "Performance Optimization",
+      "Zero-Downtime Migrations",
+      "Production Ownership",
+      "Mentoring",
+      "Performance Testing",
+      "Incident Response"
+    ]
   },
-
   "projects": [
     {
       "name": "Synctoon",
       "description": "Production-ready AI-powered 2D animation tool using LLMs and voice synthesis. Converts text scripts and audio into complete animated videos with automated lip-sync, character expressions, and frame-based rendering. Open-source on GitHub.",
-      "technologies": ["Python", "LLMs (Claude/Gemini API)", "Voice Processing", "Computer Vision", "Character Animation", "Video Processing"],
+      "technologies": [
+        "Python",
+        "LLMs (Claude/Gemini API)",
+        "Voice Processing",
+        "Computer Vision",
+        "Character Animation",
+        "Video Processing"
+      ],
       "highlights": [
         "Generates professional 2D animations using AI with lip-sync perfectly aligned to audio and dynamic character expressions",
         "Implements frame-by-frame rendering with motion control and character consistency across scenes",
@@ -147,7 +207,14 @@
     {
       "name": "ToonFrame Architect",
       "description": "AI-Powered Animation Storyboard Generator that transforms written stories and scripts into detailed animation storyboards using Google's Gemini AI.",
-      "technologies": ["React", "TypeScript", "Vite", "Google Gemini API", "jsPDF", "JSZip"],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Google Gemini API",
+        "jsPDF",
+        "JSZip"
+      ],
       "highlights": [
         "Script-to-storyboard conversion with dual start/end frames per scene",
         "Consistency Bible for character & environment tracking across scenes",
@@ -160,7 +227,13 @@
     {
       "name": "Inkwell Apprentice",
       "description": "AI-Powered Drawing Practice Tool designed to help users practice and improve their inkpen drawing skills with structured exercises and PDF practice sheets.",
-      "technologies": ["TypeScript", "React", "Google Gemini API", "Node.js", "PDF Generation"],
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Google Gemini API",
+        "Node.js",
+        "PDF Generation"
+      ],
       "highlights": [
         "Generates drawing practice sheets in PDF format with structured learning progression",
         "AI-powered assistance for creating visual prompts and drawing exercises",
@@ -173,7 +246,11 @@
     {
       "name": "2D Mouth Lipsyncing Tool Website",
       "description": "Innovative web-based tool that automates the process of creating 2D mouth lipsync animations using only audio files and text scripts.",
-      "technologies": ["Web Technologies", "Animation Processing", "Audio Analysis"],
+      "technologies": [
+        "Web Technologies",
+        "Animation Processing",
+        "Audio Analysis"
+      ],
       "highlights": [
         "Generates high-quality mouth lipsync animation with green background for easy compositing",
         "User-friendly interface accessible for both experienced and novice animators",
@@ -184,16 +261,27 @@
       "period": "Dec 2022 - Jan 2023"
     },
     {
-      "name": "Personal Agent Workspace",
-      "description": "An open-source autonomous workspace operating system built with Claude AI. Demonstrates AI-augmented knowledge work: daily standups, task orchestration, email management, persistent memory, multi-domain tracking (work, fitness, content), and Obsidian vault integration.",
-      "technologies": ["Claude API", "Obsidian", "MCP Servers", "Bash Scripting", "Git", "Markdown"],
+      "name": "Personal Agent Workspace → Kamil (v2)",
+      "description": "An autonomous personal AI agent built on Claude Code. v1 is open source; v2 (\"Kamil\") runs daily as a private harness: it triages Slack, reads and writes Notion, watches GitHub PRs, drives a 100+ skill router, and runs unattended jobs (lead scraping, job search, content pipeline) with plan-first human approval gates.",
+      "technologies": [
+        "Claude Code",
+        "Python",
+        "Node.js",
+        "SQLite",
+        "Slack API",
+        "Notion API",
+        "GitHub API",
+        "MCP Servers",
+        "Docker",
+        "Cron"
+      ],
       "highlights": [
-        "Autonomous daily standup: AI reads context, generates status snapshot, routes work intelligently",
-        "Persistent memory system: user profiles, feedback, projects, external references—all auto-indexed and searchable",
-        "Email management automation: fetch Gmail, track contacts, draft responses, log interactions",
-        "Multi-domain tracking: Taleemabad (work), fitness, business, content, contacts—unified in Obsidian vault",
-        "Serves as open-source blueprint for AI-augmented personal knowledge management",
-        "Deployed at https://github.com/Orenda-Project/personal-agent-workspace"
+        "Team orchestrator: polls Notion tickets, Slack mentions and GitHub PRs every 270s, groups events per ticket, dispatches subagents, never writes code without an approved plan",
+        "Skills router with 100+ vendored and custom skills (debugging, PR review, blog engine, FreeCAD/Blender, lead generation, WhatsApp outreach) selected per request",
+        "Self-evolution loop: failures are logged, patterns detected, and rules/skills rewritten automatically",
+        "Persistent memory + knowledge graph (SQLite) shared across sessions and cron jobs",
+        "Hard safety rails: PreToolUse hooks block secrets and oversize config, every outbound message is draft-first",
+        "v1 open source: https://github.com/Orenda-Project/personal-agent-workspace"
       ],
       "github": "https://github.com/Orenda-Project/personal-agent-workspace",
       "period": "2024 - Present"
@@ -201,7 +289,15 @@
     {
       "name": "Taleemabad CMS (React Frontend)",
       "description": "Modern React-based content management system replacing legacy Retool. Handles training management, media asset uploads, multi-vendor support, and quiz builder with S3 integration and presigned URLs.",
-      "technologies": ["React 19", "TypeScript", "Vite", "TailwindCSS", "AWS S3", "Axios", "Obsidian MCP"],
+      "technologies": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "TailwindCSS",
+        "AWS S3",
+        "Axios",
+        "Obsidian MCP"
+      ],
       "highlights": [
         "S3 presigned URL integration: secure browser-to-S3 file uploads with progress tracking and batch processing",
         "Multi-vendor architecture: vendor-aware filtering, level scoping, organization-specific course types",
@@ -216,12 +312,20 @@
     {
       "name": "Portfolio Website",
       "description": "Modern, fully responsive React portfolio website with dynamic JSON data loading and professional PDF CV generation capabilities.",
-      "technologies": ["React 18", "Vite", "jsPDF", "jsPDF-AutoTable", "Modern CSS"],
+      "technologies": [
+        "React 19",
+        "Vite 7",
+        "React Router",
+        "react-markdown",
+        "jsPDF",
+        "Netlify"
+      ],
       "highlights": [
-        "Dark theme with glassmorphism effects and smooth animations",
+        "Botanical-editorial design system, fully responsive",
         "PDF CV generation client-side with professional formatting",
         "Dynamic content management via single JSON file for easy updates",
-        "Component-based architecture with beautiful UI animations and gradient accents"
+        "Component-based architecture with beautiful UI animations and gradient accents",
+        "Content pulled live from a separate portfolio-data repo (portfolio.json + blogs.json, RSS-aggregated daily)"
       ],
       "github": "https://github.com/oyekamal/portfolio-website",
       "period": "2024 - Present"
@@ -229,7 +333,13 @@
     {
       "name": "PostgreSQL Data Migrator",
       "description": "Robust Python suite designed to efficiently transfer tables and data between PostgreSQL databases with advanced constraint handling.",
-      "technologies": ["Python 3.7+", "PostgreSQL", "SQLAlchemy", "psycopg2", "Bash"],
+      "technologies": [
+        "Python 3.7+",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "psycopg2",
+        "Bash"
+      ],
       "highlights": [
         "Schema reflection with automatic table creation and constraint handling",
         "Bulk data migration with configurable chunks for optimal performance",
@@ -242,7 +352,12 @@
     {
       "name": "PostgreSQL Streaming Physical Replication",
       "description": "Docker-based setup demonstrating PostgreSQL Streaming Physical Replication for high availability and disaster recovery.",
-      "technologies": ["PostgreSQL 15", "Docker", "Docker Compose", "Shell Scripting"],
+      "technologies": [
+        "PostgreSQL 15",
+        "Docker",
+        "Docker Compose",
+        "Shell Scripting"
+      ],
       "highlights": [
         "Primary-Replica architecture with real-time WAL streaming and Hot Standby mode",
         "Fully containerized setup with auto-configuration of replication slots",
@@ -255,7 +370,11 @@
     {
       "name": "Local-to-Internet Tunnel",
       "description": "Lightweight shell-script-based tool that instantly exposes local backends to the internet using Cloudflare tunnels with auto-detection.",
-      "technologies": ["Shell Scripting", "Cloudflare Tunnel", "DevOps"],
+      "technologies": [
+        "Shell Scripting",
+        "Cloudflare Tunnel",
+        "DevOps"
+      ],
       "highlights": [
         "Auto-detection of local backends (Django, React/Node, Flask, Java, etc.)",
         "Instant public URL generation with comprehensive process management",
@@ -268,7 +387,11 @@
     {
       "name": "Ubuntu Dev Setup",
       "description": "Automated shell script that streamlines Ubuntu development environment setup by installing essential development tools with a single command.",
-      "technologies": ["Shell Scripting", "Ubuntu/Linux", "DevOps"],
+      "technologies": [
+        "Shell Scripting",
+        "Ubuntu/Linux",
+        "DevOps"
+      ],
       "highlights": [
         "One-command setup installing Git, VS Code, Postman, Teams, pgAdmin, Docker",
         "Ensures consistent development environment across team members",
@@ -279,32 +402,49 @@
       "period": "2023"
     }
   ],
-
   "ai_work": {
     "title": "AI & Autonomous Development",
     "description": "Building with AI as a core part of the development workflow. Using Claude to accelerate architecture decisions, code generation, debugging, and autonomous agent systems.",
     "highlights": [
       {
-        "title": "Personal Agent Workspace (Open Source)",
-        "description": "An autonomous workspace operating system built with Claude. Demonstrates how AI can manage complex, multi-domain work: daily standups, task orchestration, email management, memory persistence, and project tracking.",
-        "technologies": ["Claude API", "Obsidian", "Git", "Bash Automation", "MCP Servers"],
-        "impact": "Single developer managing 5+ concurrent projects with 95% automation; serves as a blueprint for AI-augmented knowledge work"
+        "title": "Personal AI Agent \"Kamil\" (v1 open source, v2 in daily use)",
+        "description": "An autonomous Claude Code agent that triages Slack, manages Notion, watches GitHub, scrapes leads, runs a job-search pipeline and writes content — all behind plan-first approval gates. v1 is open source; v2 is the private harness running every day.",
+        "technologies": [
+          "Claude Code",
+          "MCP Servers",
+          "Python",
+          "Node.js",
+          "SQLite",
+          "Slack/Notion/GitHub APIs"
+        ],
+        "impact": "One engineer running 5+ concurrent projects with most routine work automated; a working reference for agent harness design (orchestrator, skills router, memory, safety hooks)"
       },
       {
         "title": "Claude-Augmented Development Methodology",
         "description": "Daily workflow: Use Claude for architecture design, code generation, debugging, test coverage analysis, and decision-making. Langfuse tracing for observability of AI-assisted work.",
-        "technologies": ["Claude 4.5 (Haiku, Sonnet)", "Langfuse", "Claude Code IDE", "MCP Tools"],
+        "technologies": [
+          "Claude 4.5 (Haiku, Sonnet)",
+          "Langfuse",
+          "Claude Code IDE",
+          "MCP Tools"
+        ],
         "impact": "30-40% faster feature delivery compared to traditional development; higher code quality through AI pair-programming"
       },
       {
         "title": "AI Project Portfolio",
         "description": "Creator of production-ready AI-powered tools: Synctoon (AI 2D animation), ToonFrame Architect (storyboard generation), Inkwell Apprentice (drawing practice). Each project demonstrates LLM integration, vector databases, and creative AI applications.",
-        "technologies": ["Google Gemini API", "Claude API", "OpenAI", "Vector Embeddings", "React", "Python"],
+        "technologies": [
+          "Google Gemini API",
+          "Claude API",
+          "OpenAI",
+          "Vector Embeddings",
+          "React",
+          "Python"
+        ],
         "impact": "5+ open-source AI projects; Synctoon featured on YouTube with thousands of views"
       }
     ]
   },
-
   "youtube": {
     "channels": [
       {
@@ -317,7 +457,12 @@
         "videosUrl": "https://www.youtube.com/@oykamal/videos",
         "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nAd2n4RYvn7WkEw_BKP6bE1o0zRIoMHCAEEeGd_N-C4gM=s160-c-k-c0x00ffffff-no-rj",
         "theme": "linear-gradient(135deg, #ff0000, #cc0000)",
-        "topics": ["Daily Vlogs", "Tech Insights", "Career Tips", "Lifestyle"]
+        "topics": [
+          "Daily Vlogs",
+          "Tech Insights",
+          "Career Tips",
+          "Lifestyle"
+        ]
       },
       {
         "id": 2,
@@ -329,11 +474,15 @@
         "videosUrl": "https://www.youtube.com/@kamalkecoding/videos",
         "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nAd2n4RYvn7WkEw_BKP6bE1o0zRIoMHCAEEeGd_N-C4gM=s160-c-k-c0x00ffffff-no-rj",
         "theme": "linear-gradient(135deg, #00d4ff, #0099cc)",
-        "topics": ["Code Tutorials", "Best Practices", "Live Coding", "Tech Stack"]
+        "topics": [
+          "Code Tutorials",
+          "Best Practices",
+          "Live Coding",
+          "Tech Stack"
+        ]
       }
     ]
   },
-
   "education": [
     {
       "degree": "Bachelor of Computer Science",
@@ -344,6 +493,5 @@
       "details": "Focus on software engineering, backend systems, and databases"
     }
   ],
-
   "certifications": []
 }
