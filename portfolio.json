@@ -2,12 +2,14 @@
   "personal": {
     "name": "Muhammad Kamal khan",
     "brandName": "oykamal",
-    "title": "Senior Backend Engineer | Python • Django • AWS • AI-Augmented Development",
+    "title": "Senior Backend Engineer | AI Automation & Agentic Workflows | Python • Django • AWS",
     "email": "oyekamalkhan@gmail.com",
     "phone": "+92 336 0506129",
     "location": "Islamabad, Pakistan",
-    "bio": "Senior Backend Engineer with 5+ years of experience building and scaling production systems. Python/Django specialist with deep AWS expertise (Terraform, ECS, RDS, S3). Skilled in system design, performance optimization, zero-downtime migrations, and CI/CD. Proven ability to own backend services end-to-end while leveraging AI tools (Claude) to accelerate development velocity and architectural decisions. Builder of AI-powered side projects. Strong track record mentoring junior engineers.",
-    "image": "https://ui-avatars.com/api/?name=Muhammad+Kamal&size=200&background=0f3e17&color=fffefc"
+    "bio": "Senior Backend Engineer with 5+ years of experience building and scaling production systems. Python/Django specialist with deep AWS expertise (Terraform, ECS, RDS, S3). Skilled in system design, performance optimization, zero-downtime migrations, and CI/CD. Proven ability to own backend services end-to-end while leveraging AI tools (Claude) to accelerate development velocity and architectural decisions. Builder of AI-powered side projects. Strong track record mentoring junior engineers. Available for AI automation and agentic-workflow projects — I build Claude-powered agents that run real operations: Slack/Notion/GitHub orchestration, job pipelines, content systems. Message me on WhatsApp or Instagram @kamalkecoding.",
+    "image": "https://ui-avatars.com/api/?name=Muhammad+Kamal&size=200&background=0f3e17&color=fffefc",
+    "whatsapp": "923360506129",
+    "whatsappMessage": "Hi Kamal, I found you via your portfolio and want to talk about AI automation / agentic workflows."
   },
   "social": [
     {
@@ -34,6 +36,16 @@
       "platform": "X (Twitter)",
       "url": "https://x.com/oykamal",
       "icon": "twitter"
+    },
+    {
+      "platform": "Instagram (@kamalkecoding)",
+      "url": "https://instagram.com/kamalkecoding",
+      "icon": "instagram"
+    },
+    {
+      "platform": "WhatsApp",
+      "url": "https://wa.me/923360506129?text=Hi%20Kamal%2C%20I%20found%20you%20via%20your%20portfolio%20and%20want%20to%20talk%20about%20AI%20automation%20%2F%20agentic%20workflows.",
+      "icon": "whatsapp"
     }
   ],
   "experience": [
