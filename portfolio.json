@@ -2,21 +2,22 @@
   "personal": {
     "name": "Muhammad Kamal",
     "brandName": "oykamal",
-    "title": "R&D Engineer · Problem Hunter",
+    "title": "Senior Backend & AI Engineer",
     "email": "oyekamalkhan@gmail.com",
     "phone": "+92 336 0506129",
     "location": "Islamabad, Pakistan",
-    "bio": "I work on the Tinkering R&D team at Taleemabad, an ed-tech company in Islamabad. Before R&D I spent five years on backend: Django on AWS for 10,000+ daily users, payments at Paymob, and a lot of production incidents I'd rather not repeat.",
+    "bio": "Senior engineer with 5+ years building and running production systems in Python, Django and AWS, from payment APIs at Paymob to a learning platform with 10,000+ daily users at Taleemabad. I now work in Taleemabad's R&D team, where I build AI agents, offline apps and internal tools.",
     "image": "https://ui-avatars.com/api/?name=Muhammad+Kamal&size=200&background=0f3e17&color=fffefc",
     "whatsapp": "923360506129",
-    "whatsappMessage": "Hi Kamal, I found you via your portfolio and want to talk about AI automation / agentic workflows.",
+    "whatsappMessage": "Hi Kamal, I found you through your portfolio and want to talk about a project.",
     "tagline": "I find problems people keep tripping over, then ship the smallest thing that fixes them.",
     "stack": [
-      "AI agents",
-      "Claude Code",
-      "MCP",
       "Python",
+      "Django",
+      "PostgreSQL",
+      "AWS",
       "React",
+      "AI agents",
       "Local LLMs"
     ]
   },
@@ -53,7 +54,7 @@
     },
     {
       "platform": "WhatsApp",
-      "url": "https://wa.me/923360506129?text=Hi%20Kamal%2C%20I%20found%20you%20via%20your%20portfolio%20and%20want%20to%20talk%20about%20AI%20automation%20%2F%20agentic%20workflows.",
+      "url": "https://wa.me/923360506129?text=Hi%20Kamal%2C%20I%20found%20you%20through%20your%20portfolio%20and%20want%20to%20talk%20about%20a%20project.",
       "icon": "whatsapp"
     }
   ],
@@ -67,7 +68,7 @@
       "endDate": "Present",
       "responsibilities": [
         "Find problems teachers, parents and engineers keep hitting, then prototype and ship the fix",
-        "Built offline, research-backed reading courses for Urdu and English (1,463 recorded Urdu clips)",
+        "Built offline, research-backed reading courses for Urdu and English, now live as Android apps on Google Play",
         "Run an AI agent harness (Kamil) that triages Slack, Notion and GitHub behind plan-first approval gates"
       ]
     },
@@ -217,86 +218,8 @@
   },
   "projects": [
     {
-      "name": "Synctoon",
-      "description": "Production-ready AI-powered 2D animation tool using LLMs and voice synthesis. Converts text scripts and audio into complete animated videos with automated lip-sync, character expressions, and frame-based rendering. Open-source on GitHub.",
-      "technologies": [
-        "Python",
-        "LLMs (Claude/Gemini API)",
-        "Voice Processing",
-        "Computer Vision",
-        "Character Animation",
-        "Video Processing"
-      ],
-      "highlights": [
-        "Generates professional 2D animations using AI with lip-sync perfectly aligned to audio and dynamic character expressions",
-        "Implements frame-by-frame rendering with motion control and character consistency across scenes",
-        "Democratizes animation for storytellers, educators, YouTubers, and hobbyists through AI automation",
-        "Featured on YouTube with 2K+ views; demonstrated production-ready quality for AI-powered creative tools",
-        "Showcases end-to-end AI pipeline: script parsing → voice analysis → animation generation → video composition"
-      ],
-      "github": "https://github.com/Automate-Animation/synctoon",
-      "youtube": "https://lnkd.in/dAcgne4c",
-      "period": "2023 - Present"
-    },
-    {
-      "name": "ToonFrame Architect",
-      "description": "AI-Powered Animation Storyboard Generator that transforms written stories and scripts into detailed animation storyboards using Google's Gemini AI.",
-      "technologies": [
-        "React",
-        "TypeScript",
-        "Vite",
-        "Google Gemini API",
-        "jsPDF",
-        "JSZip"
-      ],
-      "highlights": [
-        "Script-to-storyboard conversion with dual start/end frames per scene",
-        "Consistency Bible for character & environment tracking across scenes",
-        "Supports multiple image resolutions: 1K, 2K, 4K for professional workflows",
-        "Export storyboards as PDF or ZIP with modern 2D cartoon style optimization"
-      ],
-      "github": "https://github.com/oyekamal/toonframe-architect",
-      "period": "Jan 2023"
-    },
-    {
-      "name": "Inkwell Apprentice",
-      "description": "AI-Powered Drawing Practice Tool designed to help users practice and improve their inkpen drawing skills with structured exercises and PDF practice sheets.",
-      "technologies": [
-        "TypeScript",
-        "React",
-        "Google Gemini API",
-        "Node.js",
-        "PDF Generation"
-      ],
-      "highlights": [
-        "Generates drawing practice sheets in PDF format with structured learning progression",
-        "AI-powered assistance for creating visual prompts and drawing exercises",
-        "Supports beginner to advanced skill levels with automated practice material creation",
-        "Lightweight, fast interface with placeholder image generation for handling failures"
-      ],
-      "github": "https://github.com/oyekamal/inkwell-apprentice",
-      "period": "2023"
-    },
-    {
-      "name": "2D Mouth Lipsyncing Tool Website",
-      "description": "Innovative web-based tool that automates the process of creating 2D mouth lipsync animations using only audio files and text scripts.",
-      "technologies": [
-        "Web Technologies",
-        "Animation Processing",
-        "Audio Analysis"
-      ],
-      "highlights": [
-        "Generates high-quality mouth lipsync animation with green background for easy compositing",
-        "User-friendly interface accessible for both experienced and novice animators",
-        "Automated animation generation saves time while maintaining professional quality",
-        "Green screen output allows easy integration into other video projects"
-      ],
-      "github": "https://github.com/Automate-Animation/Automate-mouth-lipsync",
-      "period": "Dec 2022 - Jan 2023"
-    },
-    {
-      "name": "Personal Agent Workspace → Kamil (v2)",
-      "description": "An autonomous personal AI agent built on Claude Code. v1 is open source; v2 (\"Kamil\") runs daily as a private harness: it triages Slack, reads and writes Notion, watches GitHub PRs, drives a 100+ skill router, and runs unattended jobs (lead scraping, job search, content pipeline) with plan-first human approval gates.",
+      "name": "Kamil, a personal AI agent",
+      "description": "An AI agent built on Claude Code that watches Slack, Notion and GitHub, writes a plan for each task and waits for approval before it acts. It runs daily. A version anyone can set up is open source.",
       "technologies": [
         "Claude Code",
         "Python",
@@ -310,15 +233,48 @@
         "Cron"
       ],
       "highlights": [
-        "Team orchestrator: polls Notion tickets, Slack mentions and GitHub PRs every 270s, groups events per ticket, dispatches subagents, never writes code without an approved plan",
-        "Skills router with 100+ vendored and custom skills (debugging, PR review, blog engine, FreeCAD/Blender, lead generation, WhatsApp outreach) selected per request",
-        "Self-evolution loop: failures are logged, patterns detected, and rules/skills rewritten automatically",
-        "Persistent memory + knowledge graph (SQLite) shared across sessions and cron jobs",
-        "Hard safety rails: PreToolUse hooks block secrets and oversize config, every outbound message is draft-first",
-        "v1 open source: https://github.com/Orenda-Project/personal-agent-workspace"
+        "Groups Notion tickets, Slack mentions and GitHub PRs by task, and never writes code without an approved plan",
+        "Keeps memory in a SQLite knowledge graph shared across sessions",
+        "Hooks block secrets from being committed, and outbound messages start as drafts",
+        "Public template: https://github.com/oyekamal/kamil-harness"
       ],
-      "github": "https://github.com/Orenda-Project/personal-agent-workspace",
+      "github": "https://github.com/oyekamal/kamil-agent",
       "period": "2024 - Present"
+    },
+    {
+      "name": "maps2whatsapp",
+      "description": "A local web tool that finds businesses on Google Maps and drafts a WhatsApp message for each with an AI model on the same laptop. Every message can be edited before it goes out. Open source, for Windows, macOS and Linux.",
+      "technologies": [
+        "Node.js",
+        "Baileys",
+        "Ollama"
+      ],
+      "highlights": [
+        "No API keys, Docker or subscription",
+        "Drafts use each business's rating, website and area",
+        "Skips numbers already messaged and caps each run"
+      ],
+      "github": "https://github.com/oyekamal/maps2whatsapp",
+      "period": "2026"
+    },
+    {
+      "name": "Synctoon",
+      "description": "An open-source tool that turns a script into a lip-synced 2D cartoon. An AI model picks expressions, gestures and backgrounds, and every frame stays editable in a CSV. 100+ GitHub stars.",
+      "technologies": [
+        "Python",
+        "LLMs (Claude/Gemini API)",
+        "Voice Processing",
+        "Computer Vision",
+        "Character Animation",
+        "Video Processing"
+      ],
+      "highlights": [
+        "Lip-sync timed to the audio",
+        "One CSV row per frame, so a video can be corrected and re-rendered",
+        "Works with Claude, Gemini or local models"
+      ],
+      "github": "https://github.com/Automate-Animation/synctoon",
+      "period": "2023 - Present"
     },
     {
       "name": "Taleemabad CMS (React Frontend)",
@@ -329,40 +285,31 @@
         "Vite",
         "TailwindCSS",
         "AWS S3",
-        "Axios",
-        "Obsidian MCP"
+        "Axios"
       ],
       "highlights": [
         "S3 presigned URL integration: secure browser-to-S3 file uploads with progress tracking and batch processing",
         "Multi-vendor architecture: vendor-aware filtering, level scoping, organization-specific course types",
         "Responsive, modern UI with dark theme, loading states, and smooth animations",
-        "API integration: real-time data sync with Django backend; handles 10,000+ daily active users",
-        "Docker deployment ready with GitHub Actions CI/CD pipeline",
-        "Replaces Retool with custom, maintainable codebase; deploying to production in April 2025"
+        "Docker deployment ready with GitHub Actions CI/CD pipeline"
       ],
       "github": "https://github.com/Orenda-Project/taleemabad-cms",
       "period": "2024 - Present"
     },
     {
-      "name": "Portfolio Website",
-      "description": "Modern, fully responsive React portfolio website with dynamic JSON data loading and professional PDF CV generation capabilities.",
+      "name": "Live Voice Tutor",
+      "description": "A real-time voice agent that runs in the browser, with a fix for the bot hearing its own voice and measured reply times. Prototype.",
       "technologies": [
-        "React 19",
-        "Vite 7",
-        "React Router",
-        "react-markdown",
-        "jsPDF",
-        "Netlify"
+        "Python",
+        "Pipecat",
+        "WebRTC"
       ],
       "highlights": [
-        "Botanical-editorial design system, fully responsive",
-        "PDF CV generation client-side with professional formatting",
-        "Dynamic content management via single JSON file for easy updates",
-        "Component-based architecture with beautiful UI animations and gradient accents",
-        "Content pulled live from a separate portfolio-data repo (portfolio.json + blogs.json, RSS-aggregated daily)"
+        "Speech-to-text, model and voice can each be swapped",
+        "27+ unit tests that run without a network"
       ],
-      "github": "https://github.com/oyekamal/portfolio-website",
-      "period": "2024 - Present"
+      "github": "https://github.com/oyekamal/live-voice-tutor",
+      "period": "2026"
     },
     {
       "name": "PostgreSQL Data Migrator",
@@ -402,38 +349,24 @@
       "period": "2023"
     },
     {
-      "name": "Local-to-Internet Tunnel",
-      "description": "Lightweight shell-script-based tool that instantly exposes local backends to the internet using Cloudflare tunnels with auto-detection.",
+      "name": "ToonFrame Architect",
+      "description": "AI-Powered Animation Storyboard Generator that transforms written stories and scripts into detailed animation storyboards using Google's Gemini AI.",
       "technologies": [
-        "Shell Scripting",
-        "Cloudflare Tunnel",
-        "DevOps"
+        "React",
+        "TypeScript",
+        "Vite",
+        "Google Gemini API",
+        "jsPDF",
+        "JSZip"
       ],
       "highlights": [
-        "Auto-detection of local backends (Django, React/Node, Flask, Java, etc.)",
-        "Instant public URL generation with comprehensive process management",
-        "Free alternative to ngrok with background process management and auto-recovery",
-        "Simplifies webhook testing, API sharing, and live demos without deployment"
+        "Script-to-storyboard conversion with dual start/end frames per scene",
+        "Consistency Bible for character & environment tracking across scenes",
+        "Supports multiple image resolutions: 1K, 2K, 4K for professional workflows",
+        "Export storyboards as PDF or ZIP with modern 2D cartoon style optimization"
       ],
-      "github": "https://github.com/oyekamal/local-to-internet-tunnel",
-      "period": "2023"
-    },
-    {
-      "name": "Ubuntu Dev Setup",
-      "description": "Automated shell script that streamlines Ubuntu development environment setup by installing essential development tools with a single command.",
-      "technologies": [
-        "Shell Scripting",
-        "Ubuntu/Linux",
-        "DevOps"
-      ],
-      "highlights": [
-        "One-command setup installing Git, VS Code, Postman, Teams, pgAdmin, Docker",
-        "Ensures consistent development environment across team members",
-        "Eliminates repetitive manual installations and configuration errors",
-        "Speeds up onboarding process for new developers significantly"
-      ],
-      "github": "https://github.com/oyekamal/ubuntu-dev-setup",
-      "period": "2023"
+      "github": "https://github.com/oyekamal/toonframe-architect",
+      "period": "Jan 2023"
     }
   ],
   "ai_work": {
@@ -441,8 +374,8 @@
     "description": "Building with AI as a core part of the development workflow. Using Claude to accelerate architecture decisions, code generation, debugging, and autonomous agent systems.",
     "highlights": [
       {
-        "title": "Personal AI Agent \"Kamil\" (v1 open source, v2 in daily use)",
-        "description": "An autonomous Claude Code agent that triages Slack, manages Notion, watches GitHub, scrapes leads, runs a job-search pipeline and writes content — all behind plan-first approval gates. v1 is open source; v2 is the private harness running every day.",
+        "title": "Kamil, a personal AI agent",
+        "description": "An AI agent built on Claude Code that watches Slack, Notion and GitHub, writes a plan for each task and waits for approval before it acts. It runs daily. A version anyone can set up is open source.",
         "technologies": [
           "Claude Code",
           "MCP Servers",
@@ -451,31 +384,29 @@
           "SQLite",
           "Slack/Notion/GitHub APIs"
         ],
-        "impact": "One engineer running 5+ concurrent projects with most routine work automated; a working reference for agent harness design (orchestrator, skills router, memory, safety hooks)"
+        "impact": "Routine Slack, Notion and GitHub work is drafted by the agent and approved by me"
       },
       {
         "title": "Claude-Augmented Development Methodology",
         "description": "Daily workflow: Use Claude for architecture design, code generation, debugging, test coverage analysis, and decision-making. Langfuse tracing for observability of AI-assisted work.",
         "technologies": [
-          "Claude 4.5 (Haiku, Sonnet)",
+          "Claude Code",
           "Langfuse",
-          "Claude Code IDE",
           "MCP Tools"
         ],
         "impact": "30-40% faster feature delivery compared to traditional development; higher code quality through AI pair-programming"
       },
       {
-        "title": "AI Project Portfolio",
-        "description": "Creator of production-ready AI-powered tools: Synctoon (AI 2D animation), ToonFrame Architect (storyboard generation), Inkwell Apprentice (drawing practice). Each project demonstrates LLM integration, vector databases, and creative AI applications.",
+        "title": "Open-source AI tools",
+        "description": "Synctoon (script to 2D animation), Claude Code Flow Visualizer, maps2whatsapp and harness-evolve.",
         "technologies": [
-          "Google Gemini API",
           "Claude API",
-          "OpenAI",
-          "Vector Embeddings",
+          "Google Gemini API",
+          "Ollama",
           "React",
           "Python"
         ],
-        "impact": "5+ open-source AI projects; Synctoon featured on YouTube with thousands of views"
+        "impact": "Synctoon has 100+ GitHub stars"
       }
     ]
   },
@@ -489,8 +420,8 @@
         "url": "https://www.youtube.com/@oykamal",
         "shortsUrl": "https://www.youtube.com/@oykamal/shorts",
         "videosUrl": "https://www.youtube.com/@oykamal/videos",
-        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nAd2n4RYvn7WkEw_BKP6bE1o0zRIoMHCAEEeGd_N-C4gM=s160-c-k-c0x00ffffff-no-rj",
-        "theme": "linear-gradient(135deg, #ff0000, #cc0000)",
+        "avatar": "https://yt3.googleusercontent.com/k5omWPegLPbVLC5BXovqWmLaqIdUBfeP6PZa8FvlL2uqU_75Dqh1jDiSwK4txPUdMmI9gg-9Ig=s160-c-k-c0x00ffffff-no-rj",
+        "theme": "linear-gradient(135deg, #cc0000, #a30000)",
         "topics": [
           "Daily Vlogs",
           "Tech Insights",
@@ -506,8 +437,8 @@
         "url": "https://www.youtube.com/@kamalkecoding",
         "shortsUrl": "https://www.youtube.com/@kamalkecoding/shorts",
         "videosUrl": "https://www.youtube.com/@kamalkecoding/videos",
-        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nAd2n4RYvn7WkEw_BKP6bE1o0zRIoMHCAEEeGd_N-C4gM=s160-c-k-c0x00ffffff-no-rj",
-        "theme": "linear-gradient(135deg, #00d4ff, #0099cc)",
+        "avatar": "https://yt3.googleusercontent.com/uFrO8qtdl10yLYUqAJcQGb1rWL9l8xmR3StkcRdRwbYKVjICzVf3SDLdPMEcPRjzZoih7rbQpg=s160-c-k-c0x00ffffff-no-rj",
+        "theme": "linear-gradient(135deg, #00739c, #005a7a)",
         "topics": [
           "Code Tutorials",
           "Best Practices",
@@ -530,40 +461,10 @@
   "certifications": [],
   "problems": [
     {
-      "name": "claude-code-flow-visualizer",
-      "problem": "Nobody can see what a Claude Code setup actually does.",
-      "fix": "Renders any harness — agents, skills, hooks, MCP servers — as an interactive graph, entirely in the browser.",
-      "proof": "★14 · Playwright E2E tested",
-      "repo": "https://github.com/oyekamal/claude-code-flow-visualizer",
-      "tags": [
-        "React",
-        "Graphs",
-        "Claude Code"
-      ],
-      "mood": "curious",
-      "kamil": "This one draws how agents like me are wired. 14 stars.",
-      "kamilMood": "wow"
-    },
-    {
-      "name": "maps2whatsapp",
-      "problem": "Freelancers can't afford lead-gen tools.",
-      "fix": "Finds local businesses on Google Maps and messages them on WhatsApp, with drafts written by a local AI. No API keys, no Docker.",
-      "proof": "★12 · Windows, macOS, Linux",
-      "repo": "https://github.com/oyekamal/maps2whatsapp",
-      "tags": [
-        "Python",
-        "Ollama",
-        "WhatsApp"
-      ],
-      "mood": "cheeky",
-      "kamil": "No API keys, no Docker. He hates setup more than I do.",
-      "kamilMood": "wink"
-    },
-    {
       "name": "kamil-agent",
       "problem": "One engineer, five projects, endless busywork.",
-      "fix": "My AI engineer: triages Slack, runs Notion, watches GitHub — and does nothing until I approve its plan.",
-      "proof": "★8 · 4 forks",
+      "fix": "An AI agent that watches Slack, Notion and GitHub, writes a plan, and changes nothing until I approve it. I use my own version every day. This one is open for anyone to set up.",
+      "proof": "My version runs daily, this one is open source",
       "repo": "https://github.com/oyekamal/kamil-agent",
       "tags": [
         "Claude Code",
@@ -572,13 +473,100 @@
       ],
       "mood": "proud",
       "kamil": "That's me! I don't touch anything until he says go.",
-      "kamilMood": "happy"
+      "kamilMood": "happy",
+      "home": true,
+      "title": "Kamil, an AI agent for busywork"
+    },
+    {
+      "name": "maps2whatsapp",
+      "problem": "Freelancers can't afford lead-finding tools.",
+      "fix": "Finds local businesses on Google Maps and drafts a WhatsApp message for each with an AI model on your own laptop. You can edit every message before it goes out.",
+      "proof": "15+ GitHub stars, runs on Windows, macOS and Linux",
+      "repo": "https://github.com/oyekamal/maps2whatsapp",
+      "tags": [
+        "Python",
+        "Ollama",
+        "WhatsApp"
+      ],
+      "mood": "cheeky",
+      "kamil": "No API keys, no Docker. He hates setup more than I do.",
+      "kamilMood": "wink",
+      "home": true,
+      "title": "maps2whatsapp"
+    },
+    {
+      "name": "synctoon",
+      "problem": "Animating a talking character by hand is slow.",
+      "fix": "Turns a script into a lip-synced 2D cartoon. An AI model picks the expressions and gestures, and every frame stays editable.",
+      "proof": "100+ GitHub stars",
+      "repo": "https://github.com/Automate-Animation/synctoon",
+      "tags": [
+        "Python",
+        "LLMs",
+        "Video"
+      ],
+      "mood": "happy",
+      "kamil": "He gives it a script, it gives him a cartoon.",
+      "kamilMood": "happy",
+      "home": true,
+      "title": "Synctoon"
+    },
+    {
+      "name": "live-voice-tutor",
+      "problem": "Voice assistants hear themselves and answer their own words.",
+      "fix": "A real-time voice agent you talk to in the browser, with a working fix for that echo and a timer that measures every reply.",
+      "proof": "Prototype, open source",
+      "repo": "https://github.com/oyekamal/live-voice-tutor",
+      "tags": [
+        "Python",
+        "WebRTC",
+        "Voice"
+      ],
+      "mood": "wink",
+      "kamil": "It stopped talking to itself. I still do.",
+      "kamilMood": "wink",
+      "home": true,
+      "title": "Live Voice Tutor"
+    },
+    {
+      "name": "claude-code-flow-visualizer",
+      "problem": "Nobody can see what an AI agent setup actually does.",
+      "fix": "Draws the agents, skills, hooks and connected tools of any Claude Code project as an interactive graph, entirely in the browser.",
+      "proof": "20+ GitHub stars",
+      "repo": "https://github.com/oyekamal/claude-code-flow-visualizer",
+      "tags": [
+        "React",
+        "Graphs",
+        "Claude Code"
+      ],
+      "mood": "curious",
+      "kamil": "This one draws how agents like me are wired.",
+      "kamilMood": "wow",
+      "home": true,
+      "title": "Claude Code Flow Visualizer"
+    },
+    {
+      "name": "molde",
+      "problem": "AI app builders need the cloud.",
+      "fix": "A small model that runs offline on a phone, builds simple apps from a chat and changes them when you ask. Its error rates are published with it.",
+      "proof": "Early research, code and model public",
+      "repo": "https://github.com/Orenda-Project/molde",
+      "live": "https://orenda-project.github.io/molde/demo/",
+      "tags": [
+        "On-device AI",
+        "Android"
+      ],
+      "mood": "curious",
+      "kamil": "A tiny model that builds tiny apps. It's still learning.",
+      "kamilMood": "curious",
+      "home": true,
+      "title": "Molde"
     },
     {
       "name": "harness-evolve",
       "problem": "Agents that edit their own rules tend to get worse.",
       "fix": "An edit lands only if it beats a best-of-K retry baseline on held-out tasks.",
-      "proof": "First run found 88 stale rules",
+      "proof": "Open source, Python standard library only",
       "repo": "https://github.com/oyekamal/harness-evolve",
       "tags": [
         "Python",
@@ -588,6 +576,21 @@
       "mood": "thinking",
       "kamil": "It found 88 stale rules on day one. Some were mine.",
       "kamilMood": "wow"
+    },
+    {
+      "name": "kidnook",
+      "problem": "Parents can't choose exactly what a child sees on YouTube.",
+      "fix": "Parents approve each video or channel, and the child sees only that shelf. No account needed.",
+      "proof": "Live web app, open source",
+      "repo": "https://github.com/oyekamal/kidnook-safe-youtube-for-kids",
+      "live": "https://oyekamal.github.io/kidnook-safe-youtube-for-kids/",
+      "tags": [
+        "React",
+        "PWA"
+      ],
+      "mood": "happy",
+      "kamil": "No recommendations. No endless scroll. Just the shelf.",
+      "kamilMood": "happy"
     },
     {
       "name": "urdu-reading-course",
@@ -623,12 +626,339 @@
   ],
   "hunting": [
     {
-      "text": "A reading app that works offline on cheap phones",
-      "repo": "https://github.com/oyekamal/sound-out"
+      "text": "The math inside AI models, taught by dragging things around",
+      "repo": "https://github.com/oyekamal/math-from-zero"
     },
     {
       "text": "Real problems homeschooling families in Pakistan face",
       "repo": "https://github.com/oyekamal/homeschooling-pakistan"
+    }
+  ],
+  "highlights": [
+    {
+      "value": "10,000+",
+      "label": "daily users on the platform whose backend services I owned"
+    },
+    {
+      "value": "40%",
+      "label": "cut from critical API latency with Postgres and Redis work"
+    },
+    {
+      "value": "5",
+      "label": "Android apps live on Google Play"
+    },
+    {
+      "value": "100+",
+      "label": "GitHub stars on Synctoon, my open-source animation tool"
+    }
+  ],
+  "services": [
+    {
+      "name": "WhatsApp and booking assistants",
+      "what": "Answers the questions customers keep asking, takes a booking or an order in the chat, and passes the conversation to a person when it isn't sure.",
+      "proof": "I built an open-source WhatsApp tool and contributed to Rumi, an open-source AI assistant that runs on WhatsApp.",
+      "links": [
+        {
+          "label": "maps2whatsapp",
+          "url": "https://github.com/oyekamal/maps2whatsapp"
+        },
+        {
+          "label": "Rumi",
+          "url": "https://github.com/Orenda-Project/rumi-platform"
+        }
+      ]
+    },
+    {
+      "name": "Order and document processing",
+      "what": "Reads incoming orders, PDFs and spreadsheets, pulls out the fields you need and puts them in your system. Unclear ones wait for a person.",
+      "proof": "I've built scheduled data collectors and bulk PostgreSQL migration tools.",
+      "links": [
+        {
+          "label": "Data collector",
+          "url": "https://github.com/oyekamal/otcmarkets-api-scraper"
+        },
+        {
+          "label": "Data migrator",
+          "url": "https://github.com/oyekamal/postgresql-transfer-tool"
+        }
+      ]
+    },
+    {
+      "name": "Support reply assistants",
+      "what": "Drafts replies from your own documents and past answers. Your team reads each draft and decides what goes out.",
+      "proof": "My own agent works this way: it drafts, I approve. I've also built a voice agent that talks in the browser.",
+      "links": [
+        {
+          "label": "kamil-agent",
+          "url": "https://github.com/oyekamal/kamil-agent"
+        },
+        {
+          "label": "Voice agent",
+          "url": "https://github.com/oyekamal/live-voice-tutor"
+        }
+      ]
+    },
+    {
+      "name": "Internal tools",
+      "what": "Replaces the spreadsheet or no-code tool your team has outgrown with a web app that has logins, roles and file uploads.",
+      "proof": "At Taleemabad I built a React content system to replace a Retool one, with secure uploads straight to S3.",
+      "links": [
+        {
+          "label": "CMS code",
+          "url": "https://github.com/Orenda-Project/taleemabad-cms"
+        }
+      ]
+    },
+    {
+      "name": "Python, Django and AWS backends",
+      "what": "New APIs, slow pages made fast, and database migrations and deployments that don't take the site down.",
+      "proof": "10,000+ daily users at Taleemabad, payment APIs at Paymob, and slow endpoints improved by 80 to 90% at Central Asian Cellular Forum.",
+      "links": []
+    },
+    {
+      "name": "AI agents",
+      "what": "Connects a model to the tools you already use, such as Slack, Notion and GitHub, with logs and an approval step before it acts.",
+      "proof": "I run one daily and publish an open-source version, plus a test gate that rejects changes that make an agent worse.",
+      "links": [
+        {
+          "label": "kamil-harness",
+          "url": "https://github.com/oyekamal/kamil-harness"
+        },
+        {
+          "label": "harness-evolve",
+          "url": "https://github.com/oyekamal/harness-evolve"
+        }
+      ]
+    }
+  ],
+  "more": [
+    {
+      "group": "Websites and web apps",
+      "items": [
+        {
+          "name": "Farooqi Online Islamic Institute",
+          "what": "Course site for an online Quran school, with sign-up through WhatsApp",
+          "url": "https://farooqi-islamic-institute-wine.vercel.app",
+          "status": "Live"
+        },
+        {
+          "name": "DarziDoor",
+          "what": "Landing page for a doorstep tailoring service",
+          "url": "https://darzi-door.vercel.app",
+          "status": "Prototype"
+        },
+        {
+          "name": "Read English",
+          "what": "Free reading course, from first sounds to critical reading",
+          "url": "https://oyekamal.github.io/english-reading-course/",
+          "status": "Live"
+        },
+        {
+          "name": "Phonics Studio",
+          "what": "Soundboard and word blender for early reading",
+          "url": "https://orenda-project.github.io/phonics-studio/",
+          "status": "Live"
+        },
+        {
+          "name": "Offline LLM chat",
+          "what": "An AI chat that runs entirely inside your browser",
+          "url": "https://oyekamal.github.io/offline-llm-chat/",
+          "status": "Live"
+        },
+        {
+          "name": "Homeschooling in Pakistan",
+          "what": "Public log of problems families report",
+          "url": "https://oyekamal.github.io/homeschooling-pakistan/",
+          "status": "Live"
+        }
+      ]
+    },
+    {
+      "group": "AI and agents",
+      "items": [
+        {
+          "name": "harness-evolve",
+          "what": "Lets an agent change its own rules only when tests improve",
+          "url": "https://github.com/oyekamal/harness-evolve",
+          "status": "Open source"
+        },
+        {
+          "name": "kamil-harness",
+          "what": "Template for your own Claude Code agent",
+          "url": "https://github.com/oyekamal/kamil-harness",
+          "status": "Open source"
+        },
+        {
+          "name": "Mnemo",
+          "what": "Assistant that remembers people, facts and dates between sessions",
+          "url": "https://github.com/oyekamal/mnemo-agent",
+          "status": "Prototype"
+        },
+        {
+          "name": "Rumi Messenger",
+          "what": "Self-hosted, encrypted chat with an AI assistant built in",
+          "url": "https://github.com/Orenda-Project/rumi-messenger",
+          "status": "Open source"
+        },
+        {
+          "name": "claude-local-fallback",
+          "what": "Switches to a local model when a Claude session expires",
+          "url": "https://github.com/oyekamal/claude-local-fallback",
+          "status": "Open source"
+        },
+        {
+          "name": "agent-face",
+          "what": "93 animated expressions for AI assistants",
+          "url": "https://github.com/oyekamal/agent-face",
+          "status": "Open source"
+        }
+      ]
+    },
+    {
+      "group": "Backend and data",
+      "items": [
+        {
+          "name": "PostgreSQL data migrator",
+          "what": "Moves tables between databases in chunks, constraints included",
+          "url": "https://github.com/oyekamal/postgresql-transfer-tool",
+          "status": "Open source"
+        },
+        {
+          "name": "PostgreSQL replication",
+          "what": "Primary and standby setup in Docker",
+          "url": "https://github.com/oyekamal/Database-Replication",
+          "status": "Open source"
+        },
+        {
+          "name": "Django tenants with PgBouncer",
+          "what": "Connection pooling for multi-tenant Django",
+          "url": "https://github.com/oyekamal/Django-Tenant-PgBouncer-for-pooling",
+          "status": "Open source"
+        },
+        {
+          "name": "Offline-first task manager",
+          "what": "Django and React app designed to sync after working offline",
+          "url": "https://github.com/oyekamal/offline-first-taskmaster",
+          "status": "Prototype"
+        },
+        {
+          "name": "WatermelonDB sync API",
+          "what": "Django endpoints that sync offline mobile apps",
+          "url": "https://github.com/oyekamal/watermelon-django-sync",
+          "status": "Prototype"
+        },
+        {
+          "name": "Find Need backend",
+          "what": "Marketplace API with listings, chat and Google sign-in",
+          "url": "https://github.com/oyekamal/find-need-BE",
+          "status": "Open source"
+        },
+        {
+          "name": "OTC Markets collector",
+          "what": "Daily stock data into CSV, JSON and SQLite, with a viewer",
+          "url": "https://github.com/oyekamal/otcmarkets-api-scraper",
+          "status": "Prototype"
+        },
+        {
+          "name": "Art frame API",
+          "what": "Places artwork into framed mockups in bulk",
+          "url": "https://github.com/oyekamal/Automated-Art-Frame-Processing-Tool",
+          "status": "Prototype"
+        },
+        {
+          "name": "Local-to-internet tunnel",
+          "what": "Shares a local server through Cloudflare",
+          "url": "https://github.com/oyekamal/local-to-internet-tunnel",
+          "status": "Open source"
+        }
+      ]
+    },
+    {
+      "group": "Games",
+      "items": [
+        {
+          "name": "Ek Tap",
+          "what": "12 one-button Android games made in Godot",
+          "url": "https://github.com/oyekamal/ek-tap",
+          "status": "Open source"
+        },
+        {
+          "name": "Deep Glow",
+          "what": "Deep-sea arcade game in Godot",
+          "url": "https://github.com/oyekamal/deep-glow",
+          "status": "Open source"
+        },
+        {
+          "name": "Tiny Throne",
+          "what": "Kingdom game where a local AI writes every visitor",
+          "url": "https://github.com/oyekamal/tiny_throne",
+          "status": "Prototype"
+        },
+        {
+          "name": "Hollow Market",
+          "what": "Ghost-shop puzzle with AI-written customers",
+          "url": "https://github.com/oyekamal/hollow_market",
+          "status": "Prototype"
+        }
+      ]
+    },
+    {
+      "group": "Research and 3D",
+      "items": [
+        {
+          "name": "Urdu voice benchmark",
+          "what": "ElevenLabs and Uplift AI compared on Urdu speech",
+          "url": "https://github.com/oyekamal/urdu-tts-benchmark-elevenlabs-vs-upliftai",
+          "status": "Open source"
+        },
+        {
+          "name": "Universal phone recognition",
+          "what": "Test of models that turn speech into sounds",
+          "url": "https://github.com/oyekamal/universal-phone-recognition-poc",
+          "status": "Prototype"
+        },
+        {
+          "name": "Wan 2.2 on Colab",
+          "what": "Image-to-video scripts with timings",
+          "url": "https://github.com/oyekamal/wan22-colab",
+          "status": "Open source"
+        },
+        {
+          "name": "House designer",
+          "what": "Claude models a 5-marla house in FreeCAD",
+          "url": "https://github.com/oyekamal/freecad-claude-house-designer",
+          "status": "Open source"
+        },
+        {
+          "name": "SOLARIS micro-house",
+          "what": "Parametric model of a passive-solar house",
+          "url": "https://github.com/oyekamal/solaris-passive-solar-micro-house",
+          "status": "Prototype"
+        }
+      ]
+    },
+    {
+      "group": "Creative tools",
+      "items": [
+        {
+          "name": "ToonFrame Architect",
+          "what": "Turns a script into a storyboard",
+          "url": "https://github.com/oyekamal/toonframe-architect",
+          "status": "Open source"
+        },
+        {
+          "name": "AvatarForge",
+          "what": "Character reference art from a short description",
+          "url": "https://github.com/oyekamal/Design-your-perfect-AI-Persona",
+          "status": "Open source"
+        },
+        {
+          "name": "Inkwell Apprentice",
+          "what": "Printable ink-drawing practice pages",
+          "url": "https://github.com/oyekamal/inkwell-apprentice",
+          "status": "Open source"
+        }
+      ]
     }
   ]
 }
