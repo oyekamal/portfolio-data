@@ -242,6 +242,22 @@
       "period": "2024 - Present"
     },
     {
+      "name": "Inkwell Apprentice and Colour Apprentice",
+      "description": "Two free courses in the browser, one in pen and ink drawing and one in mixing colour. Each has 25 short lessons with practice pages to print.",
+      "technologies": [
+        "JavaScript",
+        "Vite",
+        "Canvas"
+      ],
+      "highlights": [
+        "The colour course mixes paint on screen much as real paint mixes",
+        "Draws on ten old books about colour and eleven well-known paintings",
+        "Open source, MIT licence"
+      ],
+      "github": "https://github.com/oyekamal/colour-apprentice",
+      "period": "2026 - 2027"
+    },
+    {
       "name": "maps2whatsapp",
       "description": "A local web tool that finds businesses on Google Maps and drafts a WhatsApp message for each with an AI model on the same laptop. Every message can be edited before it goes out. Open source, for Windows, macOS and Linux.",
       "technologies": [
@@ -811,6 +827,12 @@
           "what": "93 animated expressions for AI assistants",
           "url": "https://github.com/oyekamal/agent-face",
           "status": "Open source"
+        },
+        {
+          "name": "Room Sense",
+          "what": "Detects movement in a room from WiFi signals with an ESP32. An experiment, accuracy not yet measured",
+          "url": "https://github.com/oyekamal/room-sense",
+          "status": "Prototype"
         }
       ]
     },
