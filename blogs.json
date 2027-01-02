@@ -118,7 +118,7 @@
       "featured": true,
       "views": 0,
       "seo": {
-        "metaTitle": "Zero-Downtime Database Migrations Guide | PostgreSQL Production Best Practices",
+        "metaTitle": "Zero-Downtime PostgreSQL Migrations: a Guide | Muhammad Kamal",
         "metaDescription": "Execute PostgreSQL migrations on millions of rows without downtime. Learn production-tested strategies for data integrity and service availability.",
         "keywords": ["zero downtime migration", "postgresql migration", "database migration", "production database", "data integrity", "devops"],
         "ogImage": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=1200&q=80",
@@ -190,7 +190,7 @@
       "featured": false,
       "views": 0,
       "seo": {
-        "metaTitle": "Kafka vs RabbitMQ: Event-Driven Architecture Guide | Production Comparison",
+        "metaTitle": "Kafka vs RabbitMQ in Production | Muhammad Kamal",
         "metaDescription": "Compare Kafka and RabbitMQ for event-driven systems. Learn trade-offs, use cases, and implementation patterns from production experience.",
         "keywords": ["kafka vs rabbitmq", "event driven architecture", "message queue", "microservices", "kafka", "rabbitmq", "system design"],
         "ogImage": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&q=80",
